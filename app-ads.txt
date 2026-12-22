@@ -1,5 +1,5 @@
 # app-ads.txt for shubhpanchang.com (Shubh Panchang, AppStoneLab Private Limited)
-# Source: github.com/shubhpanchang/app-ads-txt. Updated 2026-10-14
+# Source: github.com/shubhpanchang/app-ads-txt. Updated 2026-12-22 (liftoff.ai DIRECT added; Liftoff rebrand)
 
 # Google AdMob
 google.com, pub-8373016025791522, DIRECT, f08c47fec0942fa0
@@ -479,8 +479,9 @@ xandr.com, 7353, RESELLER
 zetaglobal.net, 525, RESELLER
 zmaticoo.com, 5135195, RESELLER
 
-# Liftoff Monetize / Vungle (publisher 6acf46598f0c54b9af53aec3, list dated 10 Oct 2026)
+# Liftoff Monetize / Vungle (publisher 6acf46598f0c54b9af53aec3; liftoff.ai + vungle.com DIRECT per Liftoff Dec 2026 guidance; reseller list dated 10 Oct 2026, refresh from dashboard)
 vungle.com, 6acf46598f0c54b9af53aec3, DIRECT, c107d686becd2d77
+liftoff.ai, 6acf46598f0c54b9af53aec3, DIRECT, c107d686becd2d77
 33across.com, 001Pg0000197KcKIAU, RESELLER, bbea06d9c4d2853c
 contextweb.com, 562852, RESELLER, 89ff185a4c4e857c
 adagio.io, 1522, RESELLER
