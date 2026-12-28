@@ -4,6 +4,7 @@
 # Google AdMob
 google.com, pub-8373016025791522, DIRECT, f08c47fec0942fa0
 google.com, pub-5756713594973943, DIRECT, f08c47fec0942fa0
+google.com, pub-3626953536439867, DIRECT, f08c47fec0942fa0
 google.com, pub-9859266964477767, DIRECT, f08c47fec0942fa0
 
 # Meta Audience Network
